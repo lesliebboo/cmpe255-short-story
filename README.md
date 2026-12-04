@@ -22,7 +22,7 @@ This repository contains all artifacts for my short story assignment. The topic 
 | Medium article (written from scratch and published by me) | [How Do You Grade a RAG System? A Guide to RAG Evaluation](https://medium.com/@fuweihao101/how-do-you-grade-a-rag-system-a-guide-to-rag-evaluation-8d8818419b98) |
 | Slide deck on Speaker Deck | [RAG Evaluation Slides](https://speakerdeck.com/weihao/rag-evaluation-slides) |
 | Slide deck file (PDF) | [`slides/`](slides/) |
-| 10 to 15 minute explanation video | [`video/`](video/) |
+| 10 to 15 minute explanation video | [YouTube](https://youtu.be/FgK0Vuat1cw) |
 | This README | you are reading it |
 
 ## 3. Summary of the paper
